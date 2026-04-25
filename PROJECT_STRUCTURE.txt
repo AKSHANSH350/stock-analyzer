@@ -1,0 +1,74 @@
+Stock Portfolio Analyzer - Project Structure
+==============================================
+
+Location: /Users/harsh/Desktop/stock analyser
+
+ROOT FILES:
+├── package.json          (Root package.json with scripts)
+├── .env.example          (Environment variables template)
+├── .gitignore           (Git ignore file)
+├── README.md            (Complete setup instructions)
+└── PROJECT_STRUCTURE.txt (This file)
+
+DATABASE:
+└── database/
+    ├── schema.sql        (Database schema with tables, triggers, views)
+    └── seed.sql          (Sample data for stocks and prices)
+
+BACKEND (Node.js + Express):
+└── server/
+    ├── index.js          (Main server entry point)
+    ├── config/
+    │   └── database.js   (MySQL connection pool)
+    ├── middleware/
+    │   ├── auth.js       (JWT authentication)
+    │   └── validation.js (Request validation)
+    ├── controllers/
+    │   ├── authController.js
+    │   ├── portfolioController.js
+    │   ├── stockController.js
+    │   ├── transactionController.js
+    │   └── analyticsController.js
+    └── routes/
+        ├── authRoutes.js
+        ├── portfolioRoutes.js
+        ├── stockRoutes.js
+        ├── transactionRoutes.js
+        └── analyticsRoutes.js
+
+FRONTEND (React + Vite):
+└── client/
+    ├── index.html        (HTML entry point)
+    ├── package.json      (Client dependencies)
+    ├── vite.config.js    (Vite configuration)
+    └── src/
+        ├── main.jsx      (React entry point)
+        ├── App.jsx       (Main app component)
+        ├── index.css    (Global styles)
+        ├── context/
+        │   └── AuthContext.jsx (Authentication context)
+        ├── components/
+        │   ├── Layout.jsx
+        │   └── Layout.css
+        └── pages/
+            ├── Login.jsx
+            ├── Register.jsx
+            ├── Dashboard.jsx
+            ├── Dashboard.css
+            ├── PortfolioDetail.jsx
+            ├── PortfolioDetail.css
+            ├── BuySell.jsx
+            ├── BuySell.css
+            ├── Analytics.jsx
+            ├── Analytics.css
+            ├── TransactionHistory.jsx
+            ├── TransactionHistory.css
+            └── Auth.css
+
+TOTAL FILES: 40+ files
+
+If you can't see files in your file explorer:
+1. Make sure you're in: /Users/harsh/Desktop/stock analyser
+2. Refresh your file explorer/IDE (Cmd+R or F5)
+3. Show hidden files (files starting with . are hidden)
+4. Check if you're looking in the correct folder

@@ -1,0 +1,21 @@
+✅ ALL FILES ARE HERE!
+
+If you can see this file, the project is set up correctly.
+
+Location: /Users/harsh/Desktop/stock analyser
+
+QUICK START:
+1. Open Terminal
+2. cd "/Users/harsh/Desktop/stock analyser"
+3. npm install
+4. cd client && npm install && cd ..
+5. Create .env file (copy from .env.example)
+6. Set up MySQL database (see README.md)
+7. npm run dev
+
+PROJECT STRUCTURE:
+- server/     → Backend (Node.js + Express)
+- client/     → Frontend (React + Vite)
+- database/   → SQL schema and seed data
+
+See README.md for complete instructions!
